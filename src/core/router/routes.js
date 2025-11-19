@@ -17,7 +17,7 @@ export const routes = {
 
   '/projects': {
     render: Projects,
-    title: 'Project',
+    title: 'Projects',
   },
 
   '/settings': {

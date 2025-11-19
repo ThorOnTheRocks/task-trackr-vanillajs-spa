@@ -8,6 +8,10 @@ export class Router {
     window.addEventListener('popstate', () => this.handleRoute());
   }
 
+  get currentPath() {
+    return window.location.pathname;
+  }
+
   handleRoute() {
     const path = window.location.pathname;
     const route = this.routes[path] ?? this.routes['/404'];
